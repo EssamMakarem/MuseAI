@@ -86,7 +86,7 @@ MuseAI answers free-form historical and artifact questions in English, Modern St
 
 ## Documentation
 
-- 📄 [Technical Architecture & ML Engineering Report (PDF)](docs/MuseAI_Technical_Report.pdf)
+- 📄 [Technical Architecture & ML Engineering Report](docs/MuseAI_Technical_Report.pdf)
 - 📊 [Evaluation benchmarks, feature schemas and REST API contracts](BENCHMARKS_AND_API_SPEC.md)
 
 ## Museum Data & Photogrammetry Attribution
